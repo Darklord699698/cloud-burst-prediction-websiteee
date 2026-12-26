@@ -13,6 +13,7 @@ A full-stack weather monitoring and cloudburst risk forecasting web application 
 
 ---
 
+
 ## 🌐 Live Demo
 
 * 🚀 **Deployed App:** <https://cloud-burst-prediction-websiteee.onrender.com/>
@@ -63,9 +64,6 @@ cd <your-project-folder>
 npm install
 npm start
 ```
-
-> **💡 Note:** Configure your **OpenWeather** and **Unsplash** API keys in a `.env` file before starting the app.
-
 ---
 
 ## 👤 Author
